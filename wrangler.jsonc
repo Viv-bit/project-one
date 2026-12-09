@@ -2,6 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "creator-assist",
   "compatibility_date": "2026-12-09",
+  "compatibility_flags": ["nodejs_compat"],
   "main": "vinext/server/fetch-handler",
   "assets": {
     "directory": "dist/client",
@@ -13,5 +14,14 @@
       "!/_next/static/*",
       "!/*/_next/static/*"
     ]
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "vars": {
+    "NEXT_PUBLIC_API_URL": "https://project-one-be-eb1t.onrender.com"
   }
 }
